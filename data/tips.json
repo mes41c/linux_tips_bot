@@ -1437,7 +1437,7 @@
     "command": "cryptsetup luksOpen /dev/sdb1 gizli_disk",
     "title": "Şifreli Diski Açma",
     "description": "LUKS ile şifrelenmiş bölümü parola ile açar ve '/dev/mapper/gizli_disk' altında sanal bir cihaz olarak sisteme tanıtır. Mount işlemi bu sanal cihaz üzerinden yapılır.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 181,
