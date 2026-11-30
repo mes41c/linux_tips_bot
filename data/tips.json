@@ -3709,7 +3709,7 @@
     "command": "sysctl -w fs.protected_symlinks=1 fs.protected_hardlinks=1",
     "title": "Symlink ve Hardlink Yetki Yükseltme Koruması",
     "description": "'/tmp' gibi ortak yazılabilir dizinlerde saldırganların sembolik/sabit link oluşturarak root yetkili süreçleri kritik sistem dosyalarının üzerine yazmaya zorladığı yarış durumu (race condition) saldırılarını engeller.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 465,
