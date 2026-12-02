@@ -3925,7 +3925,7 @@
     "command": "find /var/www -type f -name \"*.php\" -printf \"%T@ %Tc %p\\n\" | sort -n | tail -n 10",
     "title": "Web Dizininde En Son Değiştirilen 10 Dosyayı Bulma",
     "description": "Web sunucusuna sonradan yüklenen veya değiştirilen en güncel betik dosyalarını zaman damgasına göre sıralayarak yeni atılmış web shell'leri tespit eder.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 492,
