@@ -4389,7 +4389,7 @@
     "command": "getent group sudo wheel adm",
     "title": "Ayrıcalıklı Yönetici Gruplarının Üye Denetimi",
     "description": "Tam yönetici (sudo/wheel) ve log okuma (adm) yetkisine sahip tüm kullanıcı hesaplarını sistem veritabanından tek seferde listeler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 550,
