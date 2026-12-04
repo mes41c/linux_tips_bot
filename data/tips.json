@@ -3293,7 +3293,7 @@
     "command": "sudo -u postgres psql -c \"SELECT usename, usesuper, valuntil FROM pg_shadow;\"",
     "title": "PostgreSQL Süper Kullanıcı ve Parola Geçerlilik Denetimi",
     "description": "PostgreSQL veritabanında tam yetkili (superuser) hesapları ve parola son kullanma tarihlerini denetler. Yetkisiz eklenen veritabanı yöneticilerini tespit eder.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 413,
