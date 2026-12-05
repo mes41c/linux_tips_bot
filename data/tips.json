@@ -3597,7 +3597,7 @@
     "command": "gobuster dns -d hedef.com -w subdomains.txt",
     "title": "Aktif DNS Kaba Kuvvet ile Alt Alan Adı Keşfi",
     "description": "Sertifika şeffaflık kayıtlarında görünmeyen iç veya gizli alt alan adlarını yüksek eşzamanlılıkla DNS sunucusuna sorgulayarak tespit eder.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 451,
