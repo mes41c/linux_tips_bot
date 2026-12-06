@@ -2717,7 +2717,7 @@
     "command": "xxd -l 64 supheli_dosya",
     "title": "Hex Dökümü ile Dosya İmzası İnceleme",
     "description": "Dosyanın ilk 64 baytını onaltılık (Hex) ve ASCII formatında gösterir. Uzantısı '.jpg' veya '.pdf' olarak değiştirilmiş bir ELF (7f 45 4c 46) veya PE (4d 5a) zararlısını anında teşhis etmenizi sağlar.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 341,
