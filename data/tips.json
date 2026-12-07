@@ -3013,7 +3013,7 @@
     "command": "sigma convert -t wazuh -p sysmon kural.yml",
     "title": "Sigma Kuralını Wazuh XML Formatına Dönüştürme",
     "description": "Platform bağımsız açık kaynak Sigma tehdit tespit kurallarını (YAML), doğrudan Wazuh SIEM üzerinde çalışabilecek XML kural formatına otomatik derler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 378,
