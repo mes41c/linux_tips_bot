@@ -3269,7 +3269,7 @@
     "command": "rabin2 -I supheli_dosya",
     "title": "Radare2 ile Binary Mimari ve Derleyici Özeti",
     "description": "Şüpheli dosyanın hedef işletim sistemini, CPU mimarisini, derleme dilini (Go, Rust, C/C++), strip durumunu ve güvenlik bayraklarını tek tabloda özetler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 410,
