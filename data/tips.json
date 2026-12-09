@@ -4029,7 +4029,7 @@
     "command": "sshd -t",
     "title": "SSHD Yapılandırma Söz Dizimi Testi",
     "description": "SSH servisini yeniden başlatmadan önce yapılandırma hatalarını denetler; uzak sunucuda erişimin kilitlenmesini önler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 505,
