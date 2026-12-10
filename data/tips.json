@@ -2557,7 +2557,7 @@
     "command": "openssl dgst -sha256 -hmac \"gizli_anahtar\" mesaj.txt",
     "title": "HMAC-SHA256 ile Mesaj Bütünlüğü İmzalama",
     "description": "Paylaşılan gizli bir anahtar kullanarak verinin hem bütünlüğünü hem de kaynağını doğrulayan kriptografik imza üretir. Otomasyon betikleri ve ajan mimarileri arasındaki API güvenliğinde kullanılır.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 321,
