@@ -3965,7 +3965,7 @@
     "command": "systemd-run --pty --same-dir --wait --collect -p ProtectSystem=strict -p NoNewPrivileges=yes ./test.sh",
     "title": "Güvenilmeyen Betikleri Geçici Systemd Korumalı Alanında Çalıştırma",
     "description": "Analiz edilecek bir betiği dosya sistemine yazma yetkisi kapalı ve yetki yükseltmesi engellenmiş geçici bir systemd kum havuzu (sandbox) içinde izole olarak çalıştırır.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 497,
