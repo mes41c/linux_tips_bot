@@ -3397,7 +3397,7 @@
     "command": "btrfs subvolume snapshot -r / /snapshots/ir_olay_ani",
     "title": "Olay Müdahalesi İçin Salt Okunur Btrfs Anlık Görüntüsü",
     "description": "Siber olay tespit edildiği anda sistemin o anki dosya durumu dondurularak salt okunur (read-only) bir snapshot alınır; böylece müdahale sırasında adli delillerin bozulması engellenir.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 426,
