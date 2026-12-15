@@ -3773,7 +3773,7 @@
     "command": "grype sbom:./sbom.json",
     "title": "Üretilmiş SBOM Dosyası Üzerinde Çevrimdışı Zafiyet Taraması",
     "description": "Canlı sunuculara veya imaj deposuna tekrar erişmeye gerek kalmadan mevcut SBOM envanter dosyasını güncel CVE veritabanına karşı saniyeler içinde tarar.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 473,
