@@ -2965,7 +2965,7 @@
     "command": "/var/ossec/bin/agent_control -l",
     "title": "Wazuh Manager'a Bağlı Tüm Ajanların Durum Kontrolü",
     "description": "Wazuh SIEM sunucusu üzerinde kayıtlı tüm uç noktaların (Windows, Linux, OPNsense) ID, IP ve aktif/pasif bağlantı durumlarını komut satırından hızlıca listeler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 372,
