@@ -4253,7 +4253,7 @@
     "command": "/var/ossec/bin/wazuh-agentd -t",
     "title": "Wazuh Ajan Yapılandırma Dosyası Doğrulama",
     "description": "Uç nokta ajanının 'ossec.conf' dosyasındaki değişiklikleri servisi yeniden başlatmadan önce sözdizimi hatalarına karşı test eder.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 533,
