@@ -3229,7 +3229,7 @@
     "command": "nm -D /lib/x86_64-linux-gnu/libc.so.6 | grep system",
     "title": "Paylaşımlı Kütüphane İçindeki Fonksiyon Ofsetlerini Bulma",
     "description": "Dinamik bir kütüphanenin (örn: libc) dışa aktardığı fonksiyon sembollerini ve göreceli bellek adreslerini (offset) listeler. Return-to-libc ve ROP analizi için temeldir.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 405,
