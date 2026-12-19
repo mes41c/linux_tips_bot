@@ -3005,7 +3005,7 @@
     "command": "zeek-cut id.orig_h id.resp_h ja3 ja3s < ssl.log | sort -u",
     "title": "Zeek SSL Loglarından JA3/JA3S TLS Parmak İzi Analizi",
     "description": "HTTPS trafiği şifreli olsa dahi istemci ve sunucunun TLS el sıkışma parametrelerinden üretilen JA3 hash değerlerini çıkararak bilinen zararlı yazılım ailelerini tespit eder.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 377,
