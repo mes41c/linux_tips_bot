@@ -4061,7 +4061,7 @@
     "command": "ls -la /etc/profile.d/",
     "title": "Sistem Geneli Kabuk Başlangıç Betiklerini Denetleme",
     "description": "Kullanıcı oturum açtığında otomatik çalışan profil betiklerini listeler; arka kapı veya ortam değişkeni manipülasyonlarını denetler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 509,
