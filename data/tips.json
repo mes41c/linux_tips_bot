@@ -4357,7 +4357,7 @@
     "command": "wg show all latest-handshakes",
     "title": "WireGuard Eşlerinin (Peers) Son El Sıkışma Zamanları",
     "description": "Mesh ağındaki tüm düğümlerin en son ne zaman başarılı kriptografik doğrulama yaptığını epoch zaman damgasıyla denetler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 546,
