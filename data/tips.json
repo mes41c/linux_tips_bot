@@ -2725,7 +2725,7 @@
     "command": "journalctl -u ssh -S \"2026-11-15 00:00:00\" -U \"2026-11-16 00:00:00\" -o json-pretty",
     "title": "Olay Müdahalesi İçin Yapılandırılmış JSON Log Çıktısı",
     "description": "Belirli bir zaman penceresindeki servis kayıtlarını SIEM veya Python analiz betiklerine doğrudan beslenebilecek yapılandırılmış JSON formatında dışa aktarır.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 342,
