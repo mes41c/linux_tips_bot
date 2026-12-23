@@ -4013,7 +4013,7 @@
     "command": "auditctl -w /etc/ssh/sshd_config -p wa -k sshd_config",
     "title": "SSH Sunucu Yapılandırma Değişikliği Tespiti",
     "description": "SSH servis ayarlarında yetkisiz parola girişi açma veya port değiştirme gibi sıkılaştırma ihlallerini anlık yakalar.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 503,
