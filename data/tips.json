@@ -4221,7 +4221,7 @@
     "command": "cryptsetup luksDump /dev/sdb1",
     "title": "LUKS Başlık ve Anahtar Yuvası (Key Slot) Denetimi",
     "description": "Şifreli disk başlığındaki aktif anahtar yuvalarını ve anahtar türetme fonksiyonu (PBKDF2/Argon2) parametrelerini denetler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 529,
