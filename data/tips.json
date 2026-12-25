@@ -2549,7 +2549,7 @@
     "command": "curl -s \"https://crt.sh/?q=%25.hedefdomain.com&output=json\" | jq -r '.[].name_value' | sort -u",
     "title": "Certificate Transparency Loglarından Pasif Keşif",
     "description": "Hedef alan adına paket göndermeden, herkese açık SSL/TLS sertifika şeffaflık kayıtlarından kuruma ait tüm alt alan adlarını (subdomains) pasif olarak listeler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 320,
