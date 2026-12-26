@@ -4109,7 +4109,7 @@
     "command": "lsof | grep DEL | grep -E \"libssl|libc\"",
     "title": "Bellekte Tutulan Silinmiş Kriptografi Kütüphanelerini Bulma",
     "description": "Diskte güncellenmiş ancak yeniden başlatılmadığı için bellekte eski sürümü kalan OpenSSL/Libc bağımlı süreçleri listeler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 515,
