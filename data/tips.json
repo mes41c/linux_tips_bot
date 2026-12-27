@@ -3517,7 +3517,7 @@
     "command": "python3 -c 'from scapy.all import ARP, Ether, srp; ans, _ = srp(Ether(dst=\"ff:ff:ff:ff:ff:ff\")/ARP(pdst=\"192.168.1.0/24\"), timeout=2, verbose=0); [print(r.psrc, r.hwsrc) for _, r in ans]'",
     "title": "Scapy ile Tek Satırlık Katman-2 ARP Ağ Keşfi",
     "description": "Python Scapy kütüphanesiyle yerel alt ağa ham Ethernet/ARP yayın paketleri göndererek aktif cihazların IP ve MAC adresi eşleşmelerini haritalandırır.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 441,
