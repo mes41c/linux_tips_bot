@@ -2709,7 +2709,7 @@
     "command": "stat -c \"%n | Birth: %w | Modify: %y | Change: %z\" supheli_dosya",
     "title": "Zaman Damgası Manipülasyonu (Timestomping) Tespiti",
     "description": "Saldırganlar 'touch' komutuyla dosyanın değiştirilme tarihini (Modify) geçmişe çekebilir ama kernel seviyesindeki inode değişim zamanını (Change) gizleyemez. İkisi arasındaki tutarsızlık manipülasyonu kanıtlar.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 340,
