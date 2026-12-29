@@ -4085,7 +4085,7 @@
     "command": "rpm -Va",
     "title": "RHEL/Rocky Sistemlerde Paket Bütünlüğü Doğrulama",
     "description": "Yüklü tüm RPM paketlerinin dosya boyutu, izin ve kriptografik özetlerini orijinal veritabanıyla karşılaştırarak trojanlanmış dosyaları bulur.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 512,
