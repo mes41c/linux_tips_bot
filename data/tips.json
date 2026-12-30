@@ -3389,7 +3389,7 @@
     "command": "debugfs -R \"lsdel\" /dev/sda1",
     "title": "Ext4 Dosya Sisteminde Silinmiş Inode Kayıtlarını Bulma",
     "description": "Saldırgan tarafından 'rm' ile silinmiş ancak henüz üzerine yeni veri yazılmamış dosyaların inode numaralarını, boyutlarını ve silinme zamanlarını dosya sistemi seviyesinde listeler.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 425,
