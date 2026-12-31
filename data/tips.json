@@ -2493,7 +2493,7 @@
     "command": "yara -r kurallar.yar /var/www/html",
     "title": "YARA Kuralları ile Zararlı Taraması",
     "description": "Yazdığınız veya tehdit istihbaratından aldığınız YARA imzalarını kullanarak belirtilen dizin altında özyinelemeli (recursive) olarak web shell veya zararlı yazılım tespiti yapar.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 313,
