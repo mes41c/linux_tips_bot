@@ -3573,7 +3573,7 @@
     "command": "nmap --script ssl-enum-ciphers -p 443 hedef.com",
     "title": "TLS Protokol Sürümleri ve Zayıf Şifreleme Denetimi",
     "description": "Hedef sunucunun desteklediği TLS 1.0/1.1/1.2/1.3 sürümlerini ve şifreleme paketlerini (cipher suites) analiz ederek zayıf algoritmaları (RC4, 3DES, CBC) derecelendirir.",
-    "is_published": false
+    "is_published": true
   },
   {
     "id": 448,
